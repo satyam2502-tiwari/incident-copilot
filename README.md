@@ -206,15 +206,10 @@ npm --prefix dashboard run lint
 npm --prefix dashboard run build
 ```
 
-*(Note: `mcp_server\test_tools.py` currently has 1 failing check on `healthy.json`'s `inventory-service` `error_rate_percent` dipping from `0.16` to `0.12`, which exceeds the 20% trend threshold.)*
-
 ## Roadmap
 
 - [ ] Run and record full retrieval and 10-case agent evaluation scores in `evals/RESULTS.md`
-- [ ] Resolve the `healthy.json` `error_rate_percent` trend threshold edge case in `mcp_server/test_tools.py`
-- [ ] Remove the temporary `[backend-proxy]` debug log in `dashboard/lib/backend.ts`
 - [ ] Add dashboard screenshots under `docs/`
-- [ ] Replace `dashboard/.env.example`'s `BACKEND_API_KEY` value with a placeholder before committing
 
 ## License
 
