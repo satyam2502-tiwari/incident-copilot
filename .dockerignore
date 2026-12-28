@@ -1,0 +1,17 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+.venv
+**/__pycache__
+**/*.pyc
+**/*.db
+backend/data
+backend/test_*.py
+mcp_server/test_tools.py
+evals
+dashboard
+docs
+README.md
+PROJECT_BRIEF.md

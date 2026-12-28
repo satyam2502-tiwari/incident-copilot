@@ -1,0 +1,52 @@
+[
+  {
+    "id": "memory-killed",
+    "alert": "container keeps getting killed, memory hits the limit",
+    "correct_doc": "high-memory.md"
+  },
+  {
+    "id": "disk-full",
+    "alert": "No space left on device and the node shows DiskPressure",
+    "correct_doc": "disk-full.md"
+  },
+  {
+    "id": "high-cpu",
+    "alert": "CPU stays near 100% and clients see context deadline exceeded",
+    "correct_doc": "high-cpu.md"
+  },
+  {
+    "id": "crash-loop",
+    "alert": "pod is in CrashLoopBackOff and the restart count keeps rising",
+    "correct_doc": "crash-loop.md"
+  },
+  {
+    "id": "pod-pending",
+    "alert": "pod stuck Pending, FailedScheduling, Insufficient cpu",
+    "correct_doc": "pod-pending.md"
+  },
+  {
+    "id": "image-pull",
+    "alert": "ImagePullBackOff, failed to pull image, pull access denied",
+    "correct_doc": "image-pull-error.md"
+  },
+  {
+    "id": "slow-queries",
+    "alert": "database queries are slow, statement timeout, missing index",
+    "correct_doc": "slow-queries.md"
+  },
+  {
+    "id": "expired-cert",
+    "alert": "browser says certificate has expired, NET::ERR_CERT_DATE_INVALID",
+    "correct_doc": "expired-certificate.md"
+  },
+  {
+    "id": "bad-deploy",
+    "alert": "error rate jumped right after a deployment, roll back the release",
+    "correct_doc": "bad-deployment.md"
+  },
+  {
+    "id": "db-connections",
+    "alert": "logs show too many connections to the database during busy hours",
+    "correct_doc": "database-connections.md"
+  }
+]

@@ -1,0 +1,9 @@
+sentence-transformers
+rank-bm25
+numpy
+google-genai
+python-dotenv
+mcp<2
+fastapi
+uvicorn
+langfuse

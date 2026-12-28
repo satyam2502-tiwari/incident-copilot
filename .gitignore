@@ -1,0 +1,14 @@
+.env
+.env.local
+.venv/
+node_modules/
+.next/
+__pycache__/
+*.pyc
+evals/results/*.json
+backend/data/
+*.db
+dashboard/node_modules/
+dashboard/.next/
+dashboard/.env.local
+

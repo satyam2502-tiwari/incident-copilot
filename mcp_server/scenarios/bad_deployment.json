@@ -1,0 +1,48 @@
+{
+  "name": "bad_deployment",
+  "services": {
+    "checkout-service": {
+      "pods": [
+        {
+          "name": "checkout-service-8a1b2c3d4-m5n6p",
+          "status": "Running",
+          "restarts": 0,
+          "last_state": "none",
+          "age_minutes": 8
+        }
+      ],
+      "logs": [
+        "2026-12-16T19:48:02Z INFO checkout-service listening on port 8080",
+        "2026-12-16T19:50:11Z INFO checkout-service health check ok",
+        "2026-12-16T19:52:24Z INFO checkout-service request completed status=200 duration_ms=40",
+        "2026-12-16T19:54:08Z INFO checkout-service request completed status=200 duration_ms=36",
+        "2026-12-16T19:56:19Z INFO checkout-service loaded price cache",
+        "2026-12-16T19:58:33Z INFO checkout-service request completed status=200 duration_ms=44",
+        "2026-12-16T20:00:05Z INFO checkout-service health check ok",
+        "2026-12-16T20:01:42Z INFO checkout-service request completed status=200 duration_ms=39",
+        "2026-12-16T20:02:06Z INFO checkout-service deployment v2.4.0 became ready",
+        "2026-12-16T20:02:18Z ERROR checkout-service NullPointerException in PriceCalculator",
+        "2026-12-16T20:02:47Z ERROR checkout-service failed to apply discount code: invalid config key discount.mode",
+        "2026-12-16T20:03:15Z INFO checkout-service health check ok",
+        "2026-12-16T20:03:41Z ERROR checkout-service NullPointerException in PriceCalculator",
+        "2026-12-16T20:04:22Z ERROR checkout-service checkout failed status=500",
+        "2026-12-16T20:05:08Z ERROR checkout-service failed to apply discount code: invalid config key discount.mode",
+        "2026-12-16T20:06:19Z INFO checkout-service request completed status=200 duration_ms=80",
+        "2026-12-16T20:07:02Z ERROR checkout-service NullPointerException in PriceCalculator",
+        "2026-12-16T20:08:11Z ERROR checkout-service checkout failed status=500",
+        "2026-12-16T20:09:04Z ERROR checkout-service failed to apply discount code: invalid config key discount.mode",
+        "2026-12-16T20:09:48Z ERROR checkout-service checkout failed status=500"
+      ],
+      "metrics": {
+        "memory_percent": [44, 45, 44, 46, 45, 44, 46, 45, 44, 45, 46, 45, 44, 45, 46, 45, 44, 46, 45, 44, 45, 46, 47, 46, 45, 46, 47, 46, 45, 46],
+        "cpu_percent": [20, 21, 22, 20, 21, 23, 22, 21, 20, 22, 21, 23, 22, 21, 20, 22, 21, 23, 22, 21, 24, 36, 41, 44, 48, 46, 50, 47, 49, 51],
+        "error_rate_percent": [0.4, 0.5, 0.5, 0.6, 0.4, 0.5, 0.5, 0.4, 0.5, 0.6, 0.5, 0.4, 0.5, 0.5, 0.6, 0.4, 0.5, 0.5, 0.4, 0.5, 0.5, 31.2, 36.4, 42.0, 45.5, 48.1, 51.0, 49.4, 52.2, 54.0],
+        "db_connections": [18, 17, 19, 18, 20, 19, 18, 17, 19, 18, 20, 19, 18, 17, 19, 18, 20, 19, 18, 17, 19, 18, 20, 19, 18, 21, 19, 18, 20, 19]
+      },
+      "deployments": [
+        {"version": "v2.3.0", "minutes_ago": 240},
+        {"version": "v2.4.0", "minutes_ago": 8}
+      ]
+    }
+  }
+}

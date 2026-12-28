@@ -1,0 +1,81 @@
+{
+  "name": "healthy",
+  "services": {
+    "web-service": {
+      "pods": [
+        {
+          "name": "web-service-1a2b3c4d5-p7q8r",
+          "status": "Running",
+          "restarts": 0,
+          "last_state": "none",
+          "age_minutes": 800
+        }
+      ],
+      "logs": [
+        "2026-12-16T19:40:01Z INFO web-service listening on port 8080",
+        "2026-12-16T19:42:12Z INFO web-service health check ok",
+        "2026-12-16T19:44:20Z INFO web-service request completed status=200 duration_ms=15",
+        "2026-12-16T19:46:08Z INFO web-service request completed status=200 duration_ms=18",
+        "2026-12-16T19:48:33Z INFO web-service served static assets from cache",
+        "2026-12-16T19:50:14Z INFO web-service request completed status=200 duration_ms=14",
+        "2026-12-16T19:51:47Z INFO web-service health check ok",
+        "2026-12-16T19:53:02Z INFO web-service request completed status=200 duration_ms=16",
+        "2026-12-16T19:54:28Z INFO web-service request completed status=200 duration_ms=19",
+        "2026-12-16T19:55:41Z INFO web-service health check ok",
+        "2026-12-16T19:56:55Z INFO web-service request completed status=200 duration_ms=13",
+        "2026-12-16T19:57:36Z INFO web-service rotated access log",
+        "2026-12-16T19:58:11Z INFO web-service request completed status=200 duration_ms=17",
+        "2026-12-16T19:58:49Z INFO web-service health check ok",
+        "2026-12-16T19:59:22Z INFO web-service request completed status=200 duration_ms=15",
+        "2026-12-16T19:59:58Z INFO web-service request completed status=200 duration_ms=16"
+      ],
+      "metrics": {
+        "memory_percent": [36, 37, 36, 38, 37, 36, 37, 38, 37, 36, 37, 38, 36, 37, 38, 37, 36, 37, 38, 37, 36, 37, 36, 38, 37, 36, 37, 38, 37, 36],
+        "cpu_percent": [12, 13, 11, 12, 14, 13, 12, 11, 13, 14, 12, 13, 11, 12, 14, 13, 12, 11, 13, 12, 14, 13, 12, 11, 13, 12, 14, 13, 12, 13],
+        "error_rate_percent": [0.1, 0.1, 0.2, 0.1, 0.1, 0.2, 0.1, 0.1, 0.1, 0.2, 0.1, 0.1, 0.2, 0.1, 0.1, 0.1, 0.2, 0.1, 0.1, 0.1, 0.2, 0.1, 0.1, 0.2, 0.1, 0.1, 0.1, 0.2, 0.1, 0.1],
+        "db_connections": [4, 5, 4, 5, 6, 5, 4, 5, 4, 5, 6, 5, 4, 5, 4, 5, 6, 5, 4, 5, 4, 5, 6, 5, 4, 5, 4, 5, 6, 5]
+      },
+      "deployments": [
+        {"version": "v5.0.1", "minutes_ago": 800}
+      ]
+    },
+    "inventory-service": {
+      "pods": [
+        {
+          "name": "inventory-service-9z8y7x6w5-t1u2v",
+          "status": "Running",
+          "restarts": 0,
+          "last_state": "none",
+          "age_minutes": 500
+        }
+      ],
+      "logs": [
+        "2026-12-16T19:40:08Z INFO inventory-service listening on port 8080",
+        "2026-12-16T19:42:19Z INFO inventory-service health check ok",
+        "2026-12-16T19:44:27Z INFO inventory-service request completed status=200 duration_ms=27",
+        "2026-12-16T19:46:14Z INFO inventory-service stock snapshot written",
+        "2026-12-16T19:48:40Z INFO inventory-service request completed status=200 duration_ms=25",
+        "2026-12-16T19:50:21Z INFO inventory-service health check ok",
+        "2026-12-16T19:51:55Z INFO inventory-service request completed status=200 duration_ms=29",
+        "2026-12-16T19:53:09Z INFO inventory-service request completed status=200 duration_ms=23",
+        "2026-12-16T19:54:36Z INFO inventory-service health check ok",
+        "2026-12-16T19:55:48Z INFO inventory-service request completed status=200 duration_ms=26",
+        "2026-12-16T19:57:02Z INFO inventory-service refreshed warehouse cache",
+        "2026-12-16T19:57:44Z INFO inventory-service request completed status=200 duration_ms=24",
+        "2026-12-16T19:58:18Z INFO inventory-service health check ok",
+        "2026-12-16T19:58:57Z INFO inventory-service request completed status=200 duration_ms=28",
+        "2026-12-16T19:59:29Z INFO inventory-service request completed status=200 duration_ms=22",
+        "2026-12-16T19:59:59Z INFO inventory-service health check ok"
+      ],
+      "metrics": {
+        "memory_percent": [42, 43, 42, 44, 43, 42, 43, 44, 43, 42, 43, 44, 42, 43, 44, 43, 42, 43, 44, 43, 42, 43, 42, 44, 43, 42, 43, 44, 43, 42],
+        "cpu_percent": [18, 19, 17, 18, 20, 19, 18, 17, 19, 20, 18, 19, 17, 18, 20, 19, 18, 17, 19, 18, 20, 19, 18, 17, 19, 18, 20, 19, 18, 19],
+        "error_rate_percent": [0.2, 0.1, 0.2, 0.1, 0.2, 0.1, 0.1, 0.2, 0.1, 0.2, 0.1, 0.1, 0.2, 0.1, 0.2, 0.1, 0.1, 0.2, 0.1, 0.2, 0.1, 0.1, 0.2, 0.1, 0.2, 0.1, 0.1, 0.2, 0.1, 0.1],
+        "db_connections": [9, 10, 9, 11, 10, 9, 10, 11, 10, 9, 10, 11, 9, 10, 9, 11, 10, 9, 10, 11, 10, 9, 10, 11, 9, 10, 9, 11, 10, 9]
+      },
+      "deployments": [
+        {"version": "v4.2.0", "minutes_ago": 500}
+      ]
+    }
+  }
+}
